@@ -1,6 +1,6 @@
 ### Olá, eu sou o Rafael Vilarinho 👋
 
-Estudante de **Tecnologia da Informação (Univesp)** com foco em desenvolvimento back-end, arquitetura de sistemas web e apps, modelagem de dados e automação de rotinas administrativas.
+Estudante de **Tecnologia da Informação (Univesp)** com foco em desenvolvimento back-end, arquitetura de sistemas web e apps, levantamento de requisitos e definição de regras de negócio, modelagem de dados e automação de rotinas administrativas.
 
 ---
 
